@@ -169,4 +169,4 @@ ml-project-01-fuel-economy-eda/
 ## Attribution
 
 Data: U.S. EPA / U.S. DOE, FuelEconomy.gov (public domain).
-Author: [Your Name], BS Artificial Intelligence, Machine Learning course project, 2026.
+Author: Ehsan Ullah, BS Artificial Intelligence, Machine Learning course project, 2026.
